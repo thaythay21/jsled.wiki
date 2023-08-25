@@ -1,9 +1,4 @@
-[VPS](https://www.hostinger.com.br/tutoriais/vps)
-jul 21, 2023
-
-Ariane G.
-
-18min de leitura
+**Comandos**
 
 40 Comandos Linux Que Todo Usuário Deve Conhecer
 40 Comandos Linux Que Todo Usuário Deve Conhecer
