@@ -1,4 +1,5 @@
-Linha de comando linux: Comandos Básicos
+# Linha de comando linux: Comandos Básicos 
+
 Navegar entre pastas(entrar, sair, voltar)
 Entrar: "CD" - Comando utilizado para entrar nas pastas. Exemplo:" cd" /home/baixaki/Desktop – Acessa a pasta correspondente à área de trabalho do usuário baixaki.
 
